@@ -1,4 +1,4 @@
-# Aidan Myburgh
+# Hi, I'm Aidan Myburgh
 
 Computer Science student. Interested in software development, AI and networking.
 
